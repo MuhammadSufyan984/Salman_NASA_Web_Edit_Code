@@ -1,0 +1,1173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    padding: 15px 40px;
+    height: 70px;
+}
+
+/* Navigation items */
+.nav-link {
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 25px;
+}
+
+.search-input {
+    background: transparent;
+    border: 1px solid #444;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 2px;
+    outline: none;
+    width: 200px;
+}
+
+.nav-center .logo { height: 45px; }
+
+/* Right Section */
+.nav-right { display: flex; align-items: center; }
+
+.live-container {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.live-badge {
+    background-color: black;
+    color: white;
+    padding: 3px 6px;
+    font-size: 10px;
+    border-radius: 3px;
+    margin-left: 8px;
+    transition: background-color 0.3s ease; 
+}
+
+
+.live-container:hover .live-badge {
+    background-color: #ff0000; 
+    cursor: pointer;
+}
+
+/* Hamburger Menu Styling */
+.hamburger-menu {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.hamburger-menu span {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.hamburger-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translate(10px, 10px);
+}
+
+.hamburger-menu.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(8px, -8px);
+}
+
+/* Mobile Menu Styling */
+.mobile-menu {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background-color: #000;
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+    z-index: 1000;
+    border-top: 1px solid #444;
+}
+
+.mobile-menu.active {
+    display: flex;
+}
+
+.mobile-menu .nav-link {
+    margin-right: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+}
+
+.search-input-mobile {
+    background: transparent;
+    border: 1px solid #444;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 2px;
+    outline: none;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.search-input-mobile::placeholder {
+    color: #888;
+}
+
+.live-container-mobile {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+}
+
+.mobile-search-icon {
+    display: none;
+    color: white;
+    cursor: pointer;
+    z-index: 1001;
+    padding: 5px;
+}
+
+.mobile-search-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .nav-link {
+        font-size: 14px;
+        margin-right: 15px;
+    }
+
+    .search-input {
+        width: 150px;
+        padding: 6px 10px;
+    }
+
+    .nav-center .logo {
+        height: 35px;
+    }
+
+    .live-container {
+        font-size: 14px;
+    }
+
+    .live-badge {
+        font-size: 9px;
+        padding: 2px 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        position: relative;
+        padding: 12px 15px;
+        height: auto;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .nav-left { display: none; }
+    .nav-right { display: none; }
+    .mobile-search-icon { display: flex; align-items: center; order: 3; }
+    .hamburger-menu { display: flex; order: 1; }
+    .nav-center { flex: 1; display: flex; justify-content: center; align-items: center; order: 2; }
+    .nav-center .logo { height: 40px; }
+    .mobile-menu { top: 100%; }
+    .mobile-menu .nav-link { font-size: 15px; }
+    .search-input-mobile { padding: 10px 15px; font-size: 14px; }
+    .live-container-mobile { display: flex; align-items: center; }
+    .live-container-mobile .live-badge { font-size: 10px; padding: 2px 5px; }
+    
+    /* Hero Section Mobile */
+    /* .hero-section { 
+        height: auto; 
+        padding: 30px 15px; 
+        flex-direction: column;
+        justify-content: flex-start;
+        width: 100%;
+    } */
+    
+    .hero-content { margin-top: 10px; }
+    .hero-content h1 { font-size: 32px; margin-bottom: 20px; }
+    .hero-content p { font-size: 16px; }
+    .nasa-btn { padding: 12px 25px; font-size: 14px; width: 100%; }
+    .hero-footer { flex-direction: column; gap: 15px; }
+    .hero-footer div { text-align: center; padding: 10px 0; width: 100%; 
+  } 
+}  
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+/* Navbar */
+.navbar { background: #000; color: #fff; display: flex; justify-content: space-between; align-items: center; padding: 15px 50px; }
+.navbar input { background: transparent; border: 1px solid #444; color: white; padding: 5px; }
+.nav-center img { height: 40px; }
+.live-btn span { background: #d11d1d; padding: 2px 6px; margin-left: 5px; }
+
+/* Hero */
+/* .hero-section { position: relative; width: 100%; height: 80vh; padding: 80px; color: white; background-color: #000; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; } */
+.hero-section { position: relative; width: 100%; height: auto; padding: 80px; color: white; background-color: #000; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.hero-image { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; opacity: 0.6; }
+.hero-content { position: relative; z-index: 1; margin-top: 100px; }
+.hero-text { font-size: 18px; color: #ddd; margin-bottom: 20px; color: #ffffff; text-shadow: 0 0 10px rgba(8, 8, 8, 0.7); }
+.hero-content h1 { font-size: 72px; font-weight: bold; margin-bottom: 30px; line-height: 1.2; }
+.hero-content p { font-size: 20px; margin-bottom: 20px; line-height: 1.6; }
+.nasa-btn { background: #fc3d21; border: none; color: white; padding: 15px 30px; margin-top: 20px; cursor: pointer; font-size: 15px; font-weight: bold; transition: all 0.3s ease; animation: pulse 2s infinite; }
+.nasa-btn:hover { background: #d11d1d; transform: translateY(-3px) scale(1.05); box-shadow: 0 8px 20px rgba(252, 61, 33, 0.5); animation: none; }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.02); } }
+.hero-footer { position: relative; z-index: 1; display: flex; gap: 50px; margin-top: 50px;}
+
+.news-section {
+  width: 90%;
+  margin: 50px auto;
+}
+
+.top-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+  height: 400px;
+}
+
+.card {
+  background: #f5f5f5;
+  color: #333;
+  padding: 20px;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.main-card {
+  grid-column: 1;
+  padding: 0;
+}
+
+.main-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.main-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.15));
+  z-index: 1;
+}
+
+.main-card h3 {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 2;
+  color: white;
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.image-card {
+  padding: 0;
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.15));
+  z-index: 1;
+}
+
+.image-card h3 {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 2;
+  color: white;
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+/* ✅ چھوٹے سائیڈ والے کارڈز درست کیے گئے */
+.card.small {
+  height: 100%;
+  padding: 0;
+  position: relative;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card.small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card.small::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.15));
+  z-index: 1;
+}
+
+.card.small h3 {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
+  z-index: 2;
+  color: white;
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.3;
+}
+@media (max-width: 768px) {
+  .top-grid {
+    grid-template-columns: 1fr; 
+    height: auto; 
+  }
+}
+.side-stack {
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* ✅ header-box کی colon غلطی درست */
+.header-box {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px; /* ← یہاں پر درست colon ہے */
+}
+
+.header-box span {
+  font-weight: bold;
+}
+ 
+/* Add this to make hover effects pop */
+.card:hover { transform: scale(1.02); transition: 0.3s; cursor: pointer; }
+.bottom-news-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.news-item {
+  display: flex;
+    align-items: center; /* Ye sabse important hai - ye text aur image ko beech mein align karega */
+    gap: 15px;           /* Image aur text ke beech thodi jagah dene ke liye */
+    margin-bottom: 20px;
+}
+
+.news-content {
+   display: flex;
+    flex-direction: column; /* Text ko upar-niche stack karne ke liye */
+    justify-content: center; /* Text ko vertically center align karne ke liye */ 
+    color: #000;   
+}
+
+.circle-img {
+   width: 60px;         /* Aap size adjust kar sakte hain */
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;   /* Image ko stretch hone se bachane ke liye */
+    flex-shrink: 0;
+}
+
+/* Hover Animation: Image rotate hogi */
+.news-item:hover .circle-img {
+    transform: rotate(15deg) scale(1.05);
+}
+
+.news-item p {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+    transition: color 0.3s;
+}
+
+.news-item p {
+    color: #000000 !important; /* NASA Red color on hover */
+}
+
+.read-time {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.read-time, .tag {
+    font-size: 11px;
+    color: #888;
+    text-transform: uppercase;
+    text-align: justify;
+}
+@media (max-width: 768px) {
+    .bottom-news-section {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+/* Resetting default styles */
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: white;
+} */
+
+.artemis-section {
+    height: 100vh;
+    width: 100%;
+    /* Yahan apni image ka naam likhein */
+    background-image: url('artemis.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center; 
+    padding-left: 150px;  /* Left side se spacing */
+}
+
+.content {
+    max-width: 500px;
+}
+
+.h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    opacity: 0.9;
+} 
+
+.link {
+    color: #ff3333; 
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    display: inline-block;
+} 
+
+.link:hover {
+    text-decoration: underline;
+}  
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url('https://dailygalaxy.com/wp-content/uploads/2025/10/NASAs-Artemis-II-Achieves-Major-Milestone-in-the-Return-to-the-Moon-scaled.png.webp') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+/* Dark overlay for text visibility */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+/* TEXT */
+.content {
+  position: relative;
+  max-width: 550px;
+  color: #fff;
+}
+
+.content h1 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 16px;
+  color: #ddd;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* BUTTON */
+.btn {
+  width: 35px;
+  height: 35px;
+  background: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* body {
+  background: #eaeaea;
+} */
+
+/* SECTION */
+.missions {
+  padding: 60px 80px;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.top-bar h2 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.discover {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.discover span {
+  background: red;
+  color: #fff;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+
+/* CARDS GRID */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 4fr);
+  gap: 25px;
+}
+.card {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+  cursor: pointer;
+  padding: 0%;
+}  
+
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  
+  display: block;
+} 
+
+/* DARK OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+/* TEXT */
+.text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #fff;
+}
+
+.text h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.text span {
+  background: red;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+/* Desktop default (normal hi rehne do) */
+
+/* 👇 MOBILE VIEW FIX */
+
+@media (max-width: 1024px) {
+  .cards {
+    grid-template-columns: repeat(1, 1fr); /* Tablet pe 2 cards */
+  }
+} 
+   
+
+    /* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+} */
+/* .body {
+  background: #000000;
+} */
+
+.image-of-day {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  width: 90%;
+  margin: 80px auto;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.image-text .date-label {
+  font-size: 12px;
+  color: #777;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.image-text h1 {
+  font-size: 40px;
+  font-weight: 800;
+  margin: 0 0 25px;
+  color: #111;
+}
+
+.image-text h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.image-text p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 20px;
+  max-width: 450px;
+}
+
+.archive-link {
+  color: #d50000;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.archive-link span {
+  color: #d50000;
+  font-weight: bold;
+}
+
+.image-box {
+  position: relative;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 4px;
+  text-align: right;
+}
+
+.image-box img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  border-radius: 3px;
+  display: block;
+  margin: 0 auto;
+}
+
+.view-link {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #d50000;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.view-link span {
+  font-weight: bold;
+  margin-left: 5px;
+}
+.more-nasa-images {
+  width: 90%;
+  margin: 80px auto;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.more-nasa-images h2 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+.image-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.gallery-card {
+  flex: 1;
+  min-width: 320px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 5px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.gallery-grid .large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.small-grid {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 5px;
+}
+
+.small-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-card h4 {
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+}
+
+.gallery-card p {
+  font-size: 12px;
+  color: #555;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+@media (max-width: 768px) {
+  .image-of-day {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .image-text h1 {
+    font-size: 28px;
+  }
+
+  .image-text h3 {
+    font-size: 18px;
+  }
+
+  .image-text p {
+    font-size: 14px;
+    max-width: none;
+  }
+
+  .gallery-card {
+    min-width: 100%;
+  }
+}
+/* @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;700&display=swap');
+{ margin: 0; padding: 0; box-sizing: border-box; }  */
+
+.nasa-newsletter {
+  width: 100%;
+  height: 80vh; /* Full screen height as per screenshot */
+  background: url('https://tse4.mm.bing.net/th/id/OIP.ZYeB5c_0IxFwd8dR6fmqLwHaEK?pid=Api&h=220&P=0') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+.text-content {
+  max-width: 600px;
+}
+
+h1 {
+  font-family: 'Archivo Black', sans-serif; /* Thick, bold look */
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  line-height: 1;
+  margin-bottom: 25px;
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  max-width: 450px;
+}
+
+.disclaimer {
+  font-size: 0.85rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.privacy-link {
+  color: white;
+  text-decoration: underline;
+  text-decoration-style: dotted; /* Mimicking the exact link look */
+}
+
+.signup-cta {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* The red arrow circle */
+.arrow-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #d10000; /* NASA Red */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.signup-cta:hover .arrow-circle {
+  transform: translateX(10px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .nasa-newsletter { padding: 0 5%; }
+  h1 { font-size: 2.5rem; }
+}
+/* Layout and Spacing */
+.nasa-card {
+  background-color: #f8f8f8; /* Very light gray background */
+  padding: 90px 20px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #222;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 130px; /* Space between text and image */
+  align-items: flex-start;
+}
+
+/* Left Text Side */
+.text-side { flex: 1; }
+
+.label {
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.highlight {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.body-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.learn-more {
+  text-decoration: none;
+  color: #000;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Right Image Side */
+.image-side { flex: 1; }
+
+.image-side img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.caption {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #444;
+  margin-top: 15px;
+}
+
+.credit {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+/* Responsive: Mobile View */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+/* 8888 cards */
+/* style.css */
+/* *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+/* body {
+    padding: 20px;
+}  */
+.section-title {
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #111;
+    padding: 70px 60px 50px; /* Top padding for spacing from previous section */
+}
+/* Container Grid Setup */
+.nasa-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+    gap: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Individual Card Styling */
+.card {
+    position: relative;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Text bottom pe layega */
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+/* Dark Gradient Overlay for Readability */
+.card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60%;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    z-index: 0;
+}
+
+/* Text and Button Wrapper */
+.card-text {
+    position: relative;
+    z-index: 1;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between; /* Title left, button right */
+    align-items: flex-end;
+    color: white;
+}
+
+.card-text h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+    width: 70%; /* Space for text */
+}
+
+/* Red Arrow Button */
+.btn-arrow {
+    width: 40px;
+    height: 40px;
+    background-color: #e21d26; /* NASA Red color */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+    flex-shrink: 0; /* Button size fix rahega */
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+    .nasa-grid {
+        grid-template-columns: repeat(2, 1fr); /* Tablet pe 2 cards */
+    }
+}
+
+@media (max-width: 600px) {
+    .nasa-grid {
+        grid-template-columns: 1fr; /* Mobile pe 1 card */
+    }
+}
+/* FOOTER */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; }
+
+.nasa-footer {
+    background-color: #000;
+    color: #fff;
+    padding: 60px 5%; /* Yeh padding size control karegi */
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 40px;
+}
+
+.col { flex: 1; min-width: 200px; }
+.logo-col { flex: 1.5; }
+
+.logo { width: 50px; margin-bottom: 20px; }
+h2 { font-size: 18px; margin-bottom: 15px; line-height: 1.2; }
+p { font-size: 14px; color: #ccc; margin-bottom: 15px; }
+
+.col ul { list-style: none; }
+.col li { margin-bottom: 12px; }
+.col a { text-decoration: none; color: #fff; font-size: 15px; }
+.col a:hover { text-decoration: underline; }
+
+.live-tag { background-color: #d10000; font-size: 10px; padding: 2px 5px; vertical-align: middle; }
+.join-link { display: block; margin-top: 15px; font-weight: bold; }
+
+/* Social Icons Placeholder */
+.social-icons a { margin-right: 15px; font-weight: bold; }
+
+/* Bottom Section */
+.footer-bottom { border-top: 1px solid #333; padding-top: 30px; }
+.bottom-links { display: flex; flex-wrap: wrap; gap: 20px; list-style: none; margin-bottom: 20px; }
+.bottom-links li { font-size: 13px; color: #fff; cursor: pointer; }
+.meta-data { font-size: 12px; color: #777; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .footer-content { flex-direction: column; }
+}

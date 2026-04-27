@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Navbar Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <!-- Mobile Search Icon (Left) -->
+        <div class="mobile-search-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </svg>
+        </div>
+
+        <!-- Desktop Left Navigation -->
+        <div class="nav-left">
+            <span class="nav-link">Explore ▾</span>
+            <input type="text" class="search-input" placeholder="Search">
+        </div>
+
+        <!-- Center Logo -->
+        <div class="nav-center">
+            <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA Logo" class="logo">
+        </div>
+
+        <!-- Desktop Right Navigation -->
+        <div class="nav-right">
+            <span class="nav-link">News & Events ▾</span>
+            <span class="nav-link">Multimedia ▾</span>
+            <a href="#" class="live-container">
+                NASA+ <span class="live-badge">LIVE</span>
+            </a>
+        </div>
+
+        <!-- Mobile Hamburger Menu -->
+        <div class="hamburger-menu" id="hamburgerBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- Mobile Menu Links -->
+        <div class="mobile-menu" id="mobileMenu">
+            <span class="nav-link">Explore ▾</span>
+            <span class="nav-link">News & Events ▾</span>
+            <span class="nav-link">Multimedia ▾</span>
+            <a href="#" class="live-container-mobile">
+                NASA+ <span class="live-badge">LIVE</span>
+            </a>
+            <input type="text" class="search-input-mobile" placeholder="Search">
+        </div>
+    </nav>
+
+    <!-- <script>
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        hamburgerBtn.addEventListener('click', function() {
+            mobileMenu.classList.toggle('active');
+            hamburgerBtn.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll('.nav-link, .live-container-mobile');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.remove('active');
+                hamburgerBtn.classList.remove('active');
+            });
+        });
+    </script> -->
+    <section class="hero-section">
+        <img src="https://www.slashgear.com/img/gallery/this-revolutionary-new-spaceplane-could-redefine-nasas-approach-to-spacecraft/l-intro-1698965459.jpg" alt="NASA Hero Image" class="hero-image">
+        <div class="hero-content">
+            <h1 class="hero-text">The Next Era of NASA<br>Starts with You</h1>
+            <button class="nasa-btn">NASA Force Opportunities</button>
+        </div>
+        <div class="hero-footer">
+            <div><small>FOR THE BENEFIT OF ALL</small><br><strong>Careers at NASA &rarr;</strong></div>
+            <div><small>EXPLORE WITH US</small><br><strong>How to Apply &rarr;</strong></div>
+            <div><small>INSPIRE THE WORLD</small><br><strong>Life at NASA &rarr;</strong></div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <div class="header-box"><h1>Featured News</h1> <span>Recently Published &rarr;</span></div>
+        <div class="top-grid">
+            <div class="card main-card">
+                <img src="https://dailygalaxy.com/wp-content/uploads/2026/02/Vast-and-Axiom-Secure-New-NASA-Missions-to-ISS-Accelerate-Plans-for-Commercial-Space-Stations-scaled.png.webp">
+                <h3>NASA, OPM Announce New NASA Force Website</h3></div>
+            <div class="card image-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.YnP-0tlETA9Vov_YhDf3mwHaEt?pid=Api&h=220&P=0">
+                <h3>NASA Shuts Off Instrument on Voyager 1</h3></div>
+            <div class="side-stack">
+                <div class="card small">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.CqApLBLvk-SWvLyhnE27LQHaEK?pid=Api&h=220&P=0">
+                    <h3>NASA CubeSats Advance Space Weather</h3></div>
+                <div class="card small">
+                    <img src="https://instagrammernews.com/image/CCedW8Cg0h8">
+                    <h3>NASA Heliophysics Spacecraft Witness Comet</h3></div>
+            </div>
+        </div>
+    </section>
+    <section class="bottom-news-section">
+    <div class="news-item">
+        <img src="https://mars.nasa.gov/layout/mars2020/images/PIA23764-RoverNamePlateonMars-web.jpg" alt="NASA logo" class="circle-img">
+        <div class="news-content">
+            <span class="read-time">2 MIN READ</span>
+            <p>NASA Begins Implementation for ESA’s Rosalind Franklin Mission to Mars</p>
+            <span class="tag">BLOG</span>
+        </div>
+    </div>
+
+    <div class="news-item">
+        <img src="https://bloximages.newyork1.vip.townnews.com/thepress.net/content/tncms/assets/v3/editorial/0/ec/0ec1cf3a-d2ab-5367-b3e9-a54b7a8939c0/69e10ea94bb2c.image.jpg?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize" alt="NASA logo" class="circle-img">
+            <span class="read-time">2 MIN READ</span>
+            <p>NASA's Parker Solar Probe Finds Surprises in an Explosion Near the Sun</p>
+            <span class="tag">BLOG</span>
+        </div>
+    </div>
+
+    <div class="news-item">
+        <img src="https://tse2.mm.bing.net/th/id/OIF.rr4hrAvgTin7YIP7VkSWzw?pid=Api&h=220&P=0" alt="NASA logo" class="circle-img">
+        <div class="news-content">
+            <span class="read-time">6 MIN READ</span>
+            <p>‘Interstellar Glaciers’: NASA’s SPHEREx Maps Vast Galactic Ice Regions</p>
+            <span class="tag">ARTICLE</span>
+        </div>
+    </div>
+
+    <div class="news-item">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.rC6vH2CE25s0XD8QQZkkWQAAAA?pid=Api&h=220&P=0" alt="NASA logo" class="circle-img">
+        <div class="news-content">
+            <span class="read-time">3 MIN READ</span>
+            <p>What's Up: April 2026 Skywatching Tips from NASA</p>
+            <span class="tag">ARTICLE</span>
+        </div>
+    </div>
+</section>
+<!-- <section class="hero-section">
+    <div class="content-wrapper">
+        <div class="text-content">
+            <h1>Advancing Earth Observation</h1>
+            <p>When NASA's Apollo 8 crew rounded the far side of the Moon in 1968, astronaut Bill Anders captured an image of Earth rising above the gray horizon — a photograph that quickly became a symbol of hope. Known as Earthrise, the image helped inspire the first Earth Day celebration two years later.</p>
+            <a href="#" class="cta-link">NASA's View of Our Home Planet &rarr;</a>
+        </div>
+        <div class="image-content">
+            <img src="your-earth-image.jpg" alt="Earth Observation">
+        </div>
+    </div>
+</section> -->
+<section class="hero">
+  <div class="overlay"></div>
+
+  <div class="content">
+    <h1>Advancing Earth<br>Observation</h1>
+
+    <p>
+      When NASA’s Apollo 8 crew rounded the far side of the Moon in 1968,
+      astronaut Bill Anders captured an image of Earth rising above the gray
+      horizon — a photograph that quickly became a symbol of hope.
+    </p>
+
+    <div class="btn">
+      ➜
+    </div>
+  </div>
+</section>
+<section class="missions">
+
+  <div class="top-bar">
+    <h2>NASA Missions</h2>
+    <a href="#" class="discover">
+      Discover More <span>➜</span>
+    </a>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.ib1DSGVvTBCmPszOjvj9FwHaE8?pid=Api&h=220&P=0" alt="">
+      <div class="overlay"></div>
+      <div class="text">
+        <h3>Communicating<br>with Missions</h3>
+        <span>➜</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.KeuwknCgfOqNj6pr6lTgmgEsDI?pid=Api&h=220&P=0" alt="">
+      <div class="overlay"></div>
+      <div class="text">
+        <h3>Artemis</h3>
+        <span>➜</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.mos.cms.futurecdn.net/BupVfi64bPD97aAZD3YSGQ-1200-80.jpg" alt="">
+      <div class="overlay"></div>
+      <div class="text">
+        <h3>Science<br>Missions</h3>
+        <span>➜</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.J4ReCIMNxukgwQcL0vwn-wHaEm?pid=Api&h=220&P=0" alt="">
+      <div class="overlay"></div>
+      <div class="text">
+        <h3>Spaceships<br>and Rockets</h3>
+        <span>➜</span>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+<section class="image-of-day">
+  <div class="image-text">
+    <p class="date-label">TODAY</p>
+    <h1>Image Of The Day</h1>
+
+    <h3>The Day of the Trifid Nebula</h3>
+    <p>
+      NASA celebrates Hubble’s 36th anniversary with a new image of the Trifid Nebula, 
+      a star-forming region it first captured in 1997. The telescope leveraged almost 
+      its full operational lifetime to show us changes in the nebula on human time scales 
+      with an improved camera.
+    </p>
+
+    <a href="#" class="archive-link">Browse Image Archive <span>→</span></a>
+  </div>
+
+  <div class="image-box">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.elJdYhhH7NRhGtB8fFuB3gHaF3?pid=Api&h=220&P=0" alt="The Day of the Trifid Nebula">
+    <a href="#" class="view-link">View image <span>→</span></a>
+  </div>
+</section>
+<section class="more-nasa-images">
+  <h2>More NASA Images</h2>
+
+  <div class="image-gallery">
+    <!-- Gallery Card 1 -->
+    <div class="gallery-card">
+      <div class="gallery-grid">
+        <div class="large">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.deD5sBSdGznP4RlUjAZh4wHaF7?pid=Api&h=220&P=0" alt="">
+        </div>
+        <div class="small-grid">
+          <img src="https://tse1.mm.bing.net/th/id/OIF.e5eWwdQZ4rRBwipF0qG7Tw?pid=Api&h=220&P=0" alt="">
+          <img src="https://tse1.mm.bing.net/th?id=OIF.jAVnWS%2ft3gKva5vpDGYVJw&pid=Api&h=220&P=0" alt="">
+        </div>
+      </div>
+      <h4>Artemis II Splashdown and Recovery Gallery</h4>
+      <p>70 IMAGES</p>
+    </div>
+
+    <!-- Gallery Card 2 -->
+    <div class="gallery-card">
+      <div class="gallery-grid">
+        <div class="large">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.mKufLYwB5xxaD5DYqtEFOAHaFj?pid=Api&h=220&P=0" alt="">
+        </div>
+        <div class="small-grid">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.GhgeiEKMNBGq65yDw3cB9AHaEo?pid=Api&h=220&P=0" alt="">
+          <img src="https://www.crbcnews.com/_next/image?url=https:%2F%2Fsvetvesti-prod.s3.eu-west-1.amazonaws.com%2Farticle-images-prod%2F69780fe5e095c282eebd90ed.jpg&w=1200&q=75" alt="">
+        </div>
+      </div>
+      <h4>Artemis II Lunar Flyby Gallery</h4>
+      <p>86 IMAGES</p>
+    </div>
+
+    <!-- Gallery Card 3 -->
+    <div class="gallery-card">
+      <div class="gallery-grid">
+        <div class="large">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.GZts1pQa-66beEW1Gxg1GwHaEK?pid=Api&h=220&P=0" alt="">
+        </div>
+        <div class="small-grid">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.-ud6qWs-vASiKpsYpVx6EQHaEK?pid=Api&h=220&P=0" alt="">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.XTM6gZZJAZDCVIf4kK8_YQHaE7?pid=Api&h=220&P=0" alt="">
+        </div>
+      </div>
+      <h4>Artemis II Launch Gallery</h4>
+      <p>27 IMAGES &nbsp; • &nbsp; 1 VIDEO</p>
+    </div>
+  </div>
+</section>
+<section class="nasa-newsletter">
+  <div class="container">
+    <div class="text-content">
+      <h1>Explore the<br>Universe from<br>your Inbox</h1>
+      <p class="description">Stay up-to-date on the latest news from NASA—from Earth to the Moon, the Solar System and beyond.</p>
+      <p class="disclaimer">We will never share your email address. <a href="#" class="privacy-link">Privacy Policy</a></p>
+      
+      <div class="signup-cta">
+        <span>Sign Up</span>
+        <div class="arrow-circle">
+          <span class="arrow">→</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="nasa-card">
+  <div class="container">
+    <div class="text-side">
+      <span class="label">Freedom 250</span>
+      <h2>NASA Celebrates America’s 250th Birthday</h2>
+      <p class="highlight">Our spirit of adventure and innovation will raise our nation to new heights.</p>
+      <p class="body-text">From the earliest days of exploration, to the first steps on the Moon and the missions shaping our future, NASA represents the spirit of discovery that defines our nation. As the United States approaches its semiquincentennial, Freedom 250 highlights how innovation, courage, and scientific leadership have carried America forward — and how NASA continues to expand the frontier for the next generation.</p>
+      <a href="#" class="learn-more">Learn More <span class="arrow">→</span></a>
+    </div>
+
+    <div class="image-side">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.fZTLrtrf3_kz_-F75DQZtQHaEB?pid=Api&h=220&P=0" alt="X-59">
+      <p class="caption">NASA's X-59 is helping the nation celebrate the 250th anniversary of its independence with an update to its livery – its official paint job and insignia. The X-59 has sported a Freedom 250 logo on its engine since its second flight, and it will continue showing off the new detail with every upcoming test flight.</p>
+      <p class="credit">NASA/Carla Thomas</p>
+    </div>
+  </div>
+</section>
+<h1 class="section-title">More Topics from NASA</h1>
+<div class="nasa-grid">
+    <div class="card" style="background-image: url('https://images-assets.nasa.gov/image/NHQ202503140021/NHQ202503140021~large.jpg?w=1920&h=1315&fit=clip&crop=faces%2Cfocalpoint');">
+        <div class="card-text">
+            <h3>Missions</h3>
+            <div class="btn-arrow">→</div>
+        </div>
+    </div>
+    
+    <div class="card" style="background-image: url('https://images-assets.nasa.gov/image/iss038e020234/iss038e020234~large.jpg?w=1920&h=1275&fit=clip&crop=faces%2Cfocalpoint');">
+        <div class="card-text">
+            <h3>Humans In Space</h3>
+            <div class="btn-arrow">→</div>
+        </div>
+    </div>
+
+    <div class="card" style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.wu3QGpvleDvfZOpqTf4-jQHaHa?pid=Api&h=220&P=0');">
+        <div class="card-text">
+            <h3>Earth</h3>
+            <div class="btn-arrow">→</div>
+        </div>
+    </div>
+
+    <div class="card" style="background-image: url('https://c8.alamy.com/comp/2PY0YCY/solar-system-illustration-elements-of-this-image-furnished-by-nasa-3d-illustration-2PY0YCY.jpg');">
+        <div class="card-text">
+            <h3>Our Solar System</h3>
+            <div class="btn-arrow">→</div>
+        </div>
+    </div>
+
+    <div class="card" style="background-image: url('https://tse3.mm.bing.net/th/id/OIP.3lWJH1mjdXGAI5pqRuAl6QHaE6?pid=Api&h=220&P=0');">
+        <div class="card-text">
+            <h3>Technology</h3>
+            <div class="btn-arrow">→</div>
+        </div>
+    </div>
+
+    <div class="card" style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.6HCFSWhmooAnnEWOVBdnFwHaG_?pid=Api&h=220&P=0');">
+        <div class="card-text">
+            <h3>Universe</h3>
+            <div class="btn-arrow">→</div>
+        </div>
+    </div>
+
+    <div class="card" style="background-image: url('https://assets.science.nasa.gov/dynamicimage/assets/science/cds/creative/smd-fleet/SMD_FLEET_OPERATING_CROSS-DIRECTORATE_DEC_2025_PRINT.jpg?w=4001&h=2250&fit=clip&crop=faces%2Cfocalpoint');">
+        <div class="card-text">
+            <h3>Sience Missions</h3>
+            <div class="btn-arrow">→</div>
+        </div>
+    </div>
+
+    <div class="card" style="background-image: url('https://tse3.mm.bing.net/th/id/OIP.WHDNvg9_cCuvx7_oDg-UUAHaE7?pid=Api&h=220&P=0');">
+        <div class="card-text">
+            <h3>Aeronautics</h3>
+            <div class="btn-arrow">→</div>
+        </div>
+    </div>
+</div>
+
+<footer class="nasa-footer">
+    <div class="footer-content">
+        <div class="col logo-col">
+            <img src="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg" alt="NASA" class="logo">
+            <h2>National Aeronautics and Space Administration</h2>
+            <p>NASA explores the unknown in air and space, innovates for the benefit of humanity, and inspires the world through discovery.</p>
+            <a href="#" class="about-link">About NASA's Mission</a>
+            <a href="#" class="join-link">Join Us <span class="arrow">→</span></a>
+        </div>
+
+        <div class="col">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">News & Events</a></li>
+                <li><a href="#">Multimedia</a></li>
+                <li><a href="#">NASA+ <span class="live-tag">LIVE</span></a></li>
+                <li><a href="#">Missions</a></li>
+            </ul>
+        </div>
+        <div class="col">
+            <ul>
+                <li><a href="#">Humans in Space</a></li>
+                <li><a href="#">Earth</a></li>
+                <li><a href="#">The Solar System</a></li>
+                <li><a href="#">The Universe</a></li>
+                <li><a href="#">Science</a></li>
+            </ul>
+        </div>
+        <div class="col">
+            <ul>
+                <li><a href="#">Aeronautics</a></li>
+                <li><a href="#">Technology</a></li>
+                <li><a href="#">Learning Resources</a></li>
+                <li><a href="#">About NASA</a></li>
+                <li><a href="#">NASA en Español</a></li>
+            </ul>
+        </div>
+
+        <div class="col social-col">
+            <h3>Follow NASA</h3>
+            <div class="social-icons">
+                <a href="#">f</a> <a href="#">in</a> <a href="#">x</a> <a href="#">yt</a>
+            </div>
+            <a href="#" class="extra-link">More NASA Social Accounts</a>
+            <a href="#" class="extra-link">NASA Newsletters</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <ul class="bottom-links">
+            <li>Sitemap</li><li>For Media</li><li>Privacy Policy</li><li>FOIA</li><li>No FEAR Act</li>
+            <li>Office of the IG</li><li>Budget & Annual Reports</li><li>Agency Financial Reports</li><li>Contact NASA</li><li>Accessibility</li>
+        </ul>
+        <p class="meta-data">Page Last Updated: <strong>Apr 25, 2026</strong> | Page Editor: <strong>Dacia Massengill</strong> | Responsible NASA Official: <strong>Abigail Bowman</strong></p>
+    </div>
+</footer>
+
+</body>
+</html>     
